@@ -1,11 +1,15 @@
 version: 2
 updates:
   - package-ecosystem: gitsubmodule
+    assignees:
+      - "liamniou"
     directory: /
     schedule:
       interval: daily
     open-pull-requests-limit: 5
   - package-ecosystem: github-actions
+    assignees:
+      - "liamniou"
     directory: /
     schedule:
       interval: weekly
